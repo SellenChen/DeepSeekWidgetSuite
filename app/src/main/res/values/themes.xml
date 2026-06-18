@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeepSeekBalance" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/status_green</item>
+        <item name="colorOnPrimary">@color/text_balance</item>
+        <item name="android:windowBackground">@color/bg_settings</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_balance</item>
+        <item name="colorOnSurfaceVariant">@color/text_label</item>
+    </style>
+</resources>

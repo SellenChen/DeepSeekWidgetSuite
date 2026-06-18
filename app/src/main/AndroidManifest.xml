@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.DeepSeekBalance"
+        android:supportsRtl="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DeepSeekBalance">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".PlatformLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DeepSeekBalance" />
+
+        <!-- 余额挂件 -->
+        <receiver
+            android:name=".widget.balance.BalanceWidget"
+            android:label="@string/widget_label_balance"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.sellen.dsbalance.ACTION_BALANCE_REFRESH" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_balance_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.balance.BalanceUpdateReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.sellen.dsbalance.ACTION_BALANCE_ALARM" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".widget.usage.UsageUpdateReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.sellen.dsbalance.ACTION_USAGE_ALARM" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 用量挂件 -->
+        <receiver
+            android:name=".widget.usage.UsageWidget"
+            android:label="@string/widget_label_usage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.sellen.dsbalance.USAGE_TAB_DAY" />
+                <action android:name="com.sellen.dsbalance.USAGE_TAB_WEEK" />
+                <action android:name="com.sellen.dsbalance.USAGE_TAB_MONTH" />
+                <action android:name="com.sellen.dsbalance.USAGE_REFRESH" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_usage_info" />
+        </receiver>
+    </application>
+
+</manifest>

@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keep class com.sellen.dsbalance.model.** { *; }
+-keep class okhttp3.** { *; }
+-dontwarn okhttp3.**

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gradient_start">#1a1a3e</color>
+    <color name="gradient_end">#2d1b4e</color>
+    <color name="text_balance">#E0E0FF</color>
+    <color name="text_label">#8899AA</color>
+    <color name="text_timestamp">#667788</color>
+    <color name="status_green">#00E5A0</color>
+    <color name="status_orange">#FF9800</color>
+    <color name="status_red">#FF5252</color>
+    <color name="led_glow">#00E5A040</color>
+    <color name="icon_tint">#8899AA</color>
+    <color name="bg_button_refresh">#33FFFFFF</color>
+    <color name="bg_settings">#0F0F2A</color>
+    <color name="card_bg">#1A1A3C</color>
+</resources>

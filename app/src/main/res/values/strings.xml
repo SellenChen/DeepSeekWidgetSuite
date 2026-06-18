@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepSeek组件库</string>
+    <string name="widget_label_balance">DeepSeek余额</string>
+    <string name="widget_label_usage">DeepSeek用量</string>
+    <string name="widget_title">DeepSeek</string>
+    <string name="label_api_key">API Key</string>
+    <string name="hint_api_key">请输入 DeepSeek API Key</string>
+    <string name="btn_verify_save">验证并保存</string>
+    <string name="label_refresh_interval">自动刷新间隔</string>
+    <string name="label_current_balance">当前余额</string>
+    <string name="label_last_update">上次更新</string>
+    <string name="status_no_key">未配置 API Key</string>
+    <string name="status_verifying">验证中…</string>
+    <string name="status_verified">已验证</string>
+    <string name="status_available">可用</string>
+    <string name="status_unavailable">不可用</string>
+    <string name="error_network">网络错误</string>
+    <string name="error_invalid_key">API Key 无效</string>
+
+    <string-array name="refresh_intervals">
+        <item>5秒</item>
+        <item>1分钟</item>
+        <item>5分钟</item>
+        <item>30分钟</item>
+        <item>1小时</item>
+    </string-array>
+</resources>
